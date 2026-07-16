@@ -1,0 +1,13 @@
+{
+  "name": "eventrelay-api",
+  "version": "1.0.0",
+  "description": "A dependency-free webhook relay with HMAC signatures, idempotency and retry policies.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node --check src/relay.js && node --check src/server.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
